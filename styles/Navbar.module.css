@@ -1,0 +1,25 @@
+.navContainer {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  justify-content: space-between;
+  color: #545454;
+  box-shadow: 6px 5px 5px #d7d7d7;
+  height: 40px;
+  width: 100%;
+  background-color: #fff;
+}
+
+.logo {
+  margin: auto 0;
+}
+
+.otherNavs {
+  display: flex;
+  flex-direction: row;
+ 
+}
+
+.navButton {
+  margin: auto 10px;
+}
