@@ -1,0 +1,39 @@
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  border: 1px #d7d7d7 solid;
+  margin: 1rem auto;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heart {
+
+  border-radius: 50px;
+  width: 4em;
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(90deg,rgba(175, 207, 228, 1) 0%, rgba(221, 146, 179, 1) 100%);
+  
+  margin: .6rem 1rem;
+}
+
+.headerText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.petName {
+  
+}

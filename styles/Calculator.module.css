@@ -1,0 +1,33 @@
+.calcContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.ingredientContainer {
+  display: flex;
+  border: 1px #d6d6d6 solid;
+  border-radius: 10px;
+  margin: 1rem 0;
+  padding: 1rem;
+  flex-direction: column;
+}
+
+.ingredientSet {
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.indivIngredient {
+    border: 1px #d6d6d6 solid;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+.indivIngredient:hover {
+  transform: scale(1.2);
+  transition: all 0.3s ease-in-out;
+  
+}
